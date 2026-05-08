@@ -8,3 +8,9 @@ data/pdfs/
 data/parsed_texts/
 data/registry.json
 data/smoke_registry.json
+
+QA_ACCURACY_REPORT.md
+QA_ACCURACY_REPORT_ROUND2.md
+QA_ACTUAL_ACCURACY_80_REPORT.md
+QA_ACTUAL_ACCURACY_REPORT.md
+data/eval_reports/
