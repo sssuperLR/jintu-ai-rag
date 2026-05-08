@@ -1,0 +1,983 @@
+{
+  "generated_at": "2026-05-06 22:54:43",
+  "test_name": "actual_accuracy_40_questions",
+  "model": "qwen3.6-flash-2026-04-16",
+  "embedding_model": "local-hash",
+  "use_llm_api": true,
+  "summary": {
+    "total_cases": 40,
+    "passed_cases": 39,
+    "failed_cases": 1,
+    "accuracy": 0.975,
+    "answer_keyword_hit_rate": 0.975,
+    "source_hit_rate": 1.0,
+    "average_seconds": 0.58,
+    "by_category": {
+      "基础事实型": {
+        "total_cases": 10,
+        "passed_cases": 10,
+        "accuracy": 1.0,
+        "answer_keyword_hit_rate": 1.0,
+        "source_hit_rate": 1.0
+      },
+      "列表归纳型": {
+        "total_cases": 10,
+        "passed_cases": 10,
+        "accuracy": 1.0,
+        "answer_keyword_hit_rate": 1.0,
+        "source_hit_rate": 1.0
+      },
+      "规则细节型": {
+        "total_cases": 10,
+        "passed_cases": 9,
+        "accuracy": 0.9,
+        "answer_keyword_hit_rate": 0.9,
+        "source_hit_rate": 1.0
+      },
+      "边界拒答型": {
+        "total_cases": 10,
+        "passed_cases": 10,
+        "accuracy": 1.0,
+        "answer_keyword_hit_rate": 1.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    "by_route": {
+      "registry-field": 10,
+      "registry-list": 9,
+      "rag": 2,
+      "registry-rule": 9,
+      "boundary": 10
+    },
+    "failed_case_ids": [
+      "A-R04"
+    ]
+  },
+  "results": [
+    {
+      "case_id": "A-F01",
+      "category": "基础事实型",
+      "question": "太空电梯工程设计专项赛报名截止到哪天？",
+      "expected_keywords": [
+        "2024年7月15日"
+      ],
+      "expected_source_keywords": [
+        "12_",
+        "太空电梯"
+      ],
+      "note": "单赛项报名截止时间。",
+      "answer": "太空电梯工程设计专项赛的报名截止时间是：2024年7月15日。\n\n【来源PDF】：12_太空电梯工程设计专项赛.pdf",
+      "sources": [
+        "12_太空电梯工程设计专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F02",
+      "category": "基础事实型",
+      "question": "泰迪杯数据挖掘挑战赛的官网是什么？",
+      "expected_keywords": [
+        "https://www.tipdm.org"
+      ],
+      "expected_source_keywords": [
+        "03_",
+        "泰迪杯"
+      ],
+      "note": "单赛项官网。",
+      "answer": "2024年（第12届）“泰迪杯”数据挖掘挑战赛的官网链接是：https://www.tipdm.org。\n\n【来源PDF】：03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf",
+      "sources": [
+        "03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F03",
+      "category": "基础事实型",
+      "question": "无人驾驶智能车专项赛是什么类型？",
+      "expected_keywords": [
+        "学科竞赛类"
+      ],
+      "expected_source_keywords": [
+        "14_",
+        "无人驾驶"
+      ],
+      "note": "单赛项类型。",
+      "answer": "无人驾驶智能车专项赛的赛道/类型是：学科竞赛类。\n\n【来源PDF】：14_无人驾驶智能车专项赛.pdf",
+      "sources": [
+        "14_无人驾驶智能车专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F04",
+      "category": "基础事实型",
+      "question": "机器人工程设计专项赛属于哪个类别？",
+      "expected_keywords": [
+        "文体艺术类"
+      ],
+      "expected_source_keywords": [
+        "05_",
+        "机器人工程"
+      ],
+      "note": "单赛项类别。",
+      "answer": "机器人工程设计专项赛的赛道/类型是：文体艺术类。\n\n【来源PDF】：05_机器人工程设计专项赛.pdf",
+      "sources": [
+        "05_机器人工程设计专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F05",
+      "category": "基础事实型",
+      "question": "智能芯片与计算思维专项赛由哪个单位组织？",
+      "expected_keywords": [
+        "中国少年儿童发展服务中心"
+      ],
+      "expected_source_keywords": [
+        "18_",
+        "智能芯片"
+      ],
+      "note": "单赛项组织单位。",
+      "answer": "智能芯片与计算思维专项赛的组织单位是：中国少年儿童发展服务中心。\n\n【来源PDF】：18_智能芯片与计算思维专项赛.pdf",
+      "sources": [
+        "18_智能芯片与计算思维专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F06",
+      "category": "基础事实型",
+      "question": "虚拟仿真平台创新设计专项赛报名什么时候截止？",
+      "expected_keywords": [
+        "2024年5月15日"
+      ],
+      "expected_source_keywords": [
+        "15_",
+        "虚拟仿真"
+      ],
+      "note": "单赛项报名截止时间。",
+      "answer": "虚拟仿真平台创新设计专项赛的报名截止时间是：2024年5月15日。\n\n【来源PDF】：15_虚拟仿真平台创新设计专项赛.pdf",
+      "sources": [
+        "15_虚拟仿真平台创新设计专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F07",
+      "category": "基础事实型",
+      "question": "极地资源勘探专项赛的报名截止时间是什么？",
+      "expected_keywords": [
+        "2024年5月15日"
+      ],
+      "expected_source_keywords": [
+        "06_",
+        "极地资源"
+      ],
+      "note": "单赛项报名截止时间。",
+      "answer": "极地资源勘探专项赛的报名截止时间是：2024年5月15日。\n\n【来源PDF】：06_极地资源勘探专项赛.pdf",
+      "sources": [
+        "06_极地资源勘探专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F08",
+      "category": "基础事实型",
+      "question": "智慧城市主题设计专项赛官网链接是什么？",
+      "expected_keywords": [
+        "https://aiic.china61.org.cn"
+      ],
+      "expected_source_keywords": [
+        "16_",
+        "智慧城市"
+      ],
+      "note": "单赛项官网。",
+      "answer": "智慧城市主题设计专项赛的官网链接是：https://aiic.china61.org.cn/。\n\n【来源PDF】：16_智慧城市主题设计专项赛.pdf",
+      "sources": [
+        "16_智慧城市主题设计专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F09",
+      "category": "基础事实型",
+      "question": "生成式人工智能应用专项赛的赛道/类型是什么？",
+      "expected_keywords": [
+        "文体艺术类"
+      ],
+      "expected_source_keywords": [
+        "11_",
+        "生成式人工智能"
+      ],
+      "note": "单赛项类型。",
+      "answer": "生成式人工智能应用专项赛的赛道/类型是：文体艺术类。\n\n【来源PDF】：11_生成式人工智能应用专项赛.pdf",
+      "sources": [
+        "11_生成式人工智能应用专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-F10",
+      "category": "基础事实型",
+      "question": "开源鸿蒙机器人专项赛的组织单位是哪一个？",
+      "expected_keywords": [
+        "中国少年儿童发展服务中心"
+      ],
+      "expected_source_keywords": [
+        "08_",
+        "开源鸿蒙"
+      ],
+      "note": "单赛项组织单位。",
+      "answer": "开源鸿蒙机器人专项赛的组织单位是：中国少年儿童发展服务中心。\n\n【来源PDF】：08_开源鸿蒙机器人专项赛.pdf",
+      "sources": [
+        "08_开源鸿蒙机器人专项赛.pdf"
+      ],
+      "route": "registry-field",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L01",
+      "category": "列表归纳型",
+      "question": "机器人相关竞赛有哪些？",
+      "expected_keywords": [
+        "机器人工程设计专项赛",
+        "竞技机器人专项赛",
+        "开源鸿蒙机器人专项赛"
+      ],
+      "expected_source_keywords": [
+        "05_",
+        "07_",
+        "08_"
+      ],
+      "note": "主题列表：机器人。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. 机器人工程设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：05_机器人工程设计专项赛.pdf）\n2. 竞技机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：07_竞技机器人专项赛.pdf）\n3. 开源鸿蒙机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：08_开源鸿蒙机器人专项赛.pdf）\n4. 太空探索智能机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：13_太空探索智能机器人专项赛.pdf）",
+      "sources": [
+        "05_机器人工程设计专项赛.pdf",
+        "07_竞技机器人专项赛.pdf",
+        "08_开源鸿蒙机器人专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 4,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L02",
+      "category": "列表归纳型",
+      "question": "人工智能方向有哪些竞赛？",
+      "expected_keywords": [
+        "人工智能综合创新专项赛",
+        "生成式人工智能应用专项赛"
+      ],
+      "expected_source_keywords": [
+        "09_",
+        "11_"
+      ],
+      "note": "主题列表：人工智能。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. “未来校园”智能应用专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：01_“未来校园”智能应用专项赛.pdf）\n2. 人工智能综合创新专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：09_人工智能综合创新专项赛.pdf）\n3. 生成式人工智能应用专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：11_生成式人工智能应用专项赛.pdf）\n4. 太空探索智能机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：13_太空探索智能机器人专项赛.pdf）\n5. 无人驾驶智能车专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：14_无人驾驶智能车专项赛.pdf）\n6. 智能数据采集装置设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：17_智能数据采集装置设计专项赛.pdf）\n7. 智能芯片与计算思维专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：18_智能芯片与计算思维专项赛.pdf）",
+      "sources": [
+        "01_“未来校园”智能应用专项赛.pdf",
+        "09_人工智能综合创新专项赛.pdf",
+        "11_生成式人工智能应用专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf",
+        "18_智能芯片与计算思维专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 7,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L03",
+      "category": "列表归纳型",
+      "question": "有哪些和太空有关的竞赛？",
+      "expected_keywords": [
+        "太空电梯工程设计专项赛",
+        "太空探索智能机器人专项赛"
+      ],
+      "expected_source_keywords": [
+        "12_",
+        "13_"
+      ],
+      "note": "主题列表：太空。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. 太空电梯工程设计专项赛（报名截止：2024年7月15日；组织单位：中国少年儿童发展服务中心；来源PDF：12_太空电梯工程设计专项赛.pdf）\n2. 太空探索智能机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：13_太空探索智能机器人专项赛.pdf）",
+      "sources": [
+        "12_太空电梯工程设计专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 2,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L04",
+      "category": "列表归纳型",
+      "question": "数据方向可以参加哪些竞赛？",
+      "expected_keywords": [
+        "泰迪杯",
+        "智能数据采集装置设计专项赛"
+      ],
+      "expected_source_keywords": [
+        "03_",
+        "17_"
+      ],
+      "note": "主题列表：数据。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. 智能数据采集装置设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：17_智能数据采集装置设计专项赛.pdf）\n2. 2024年（第12届）“泰迪杯”数据挖掘挑战赛（报名截止：2024年4月12日；组织单位：广东泰迪智能科技股份有限公司；来源PDF：03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf）",
+      "sources": [
+        "17_智能数据采集装置设计专项赛.pdf",
+        "03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 2,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L05",
+      "category": "列表归纳型",
+      "question": "编程相关竞赛有哪些？",
+      "expected_keywords": [
+        "3D编程模型创新设计专项赛",
+        "编程创作与信息学专项赛"
+      ],
+      "expected_source_keywords": [
+        "02_",
+        "04_"
+      ],
+      "note": "主题列表：编程。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. 3D编程模型创新设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：02_3D编程模型创新设计专项赛.pdf）\n2. 编程创作与信息学专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：04_编程创作与信息学专项赛.pdf）",
+      "sources": [
+        "02_3D编程模型创新设计专项赛.pdf",
+        "04_编程创作与信息学专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 2,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L06",
+      "category": "列表归纳型",
+      "question": "设计类竞赛有哪些？",
+      "expected_keywords": [
+        "机器人工程设计专项赛",
+        "智慧城市主题设计专项赛"
+      ],
+      "expected_source_keywords": [
+        "05_",
+        "16_"
+      ],
+      "note": "主题列表：设计。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. 3D编程模型创新设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：02_3D编程模型创新设计专项赛.pdf）\n2. 机器人工程设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：05_机器人工程设计专项赛.pdf）\n3. 三维程序创意设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：10_三维程序创意设计专项赛.pdf）\n4. 太空电梯工程设计专项赛（报名截止：2024年7月15日；组织单位：中国少年儿童发展服务中心；来源PDF：12_太空电梯工程设计专项赛.pdf）\n5. 虚拟仿真平台创新设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：15_虚拟仿真平台创新设计专项赛.pdf）\n6. 智慧城市主题设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：16_智慧城市主题设计专项赛.pdf）\n7. 智能数据采集装置设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：17_智能数据采集装置设计专项赛.pdf）",
+      "sources": [
+        "02_3D编程模型创新设计专项赛.pdf",
+        "05_机器人工程设计专项赛.pdf",
+        "10_三维程序创意设计专项赛.pdf",
+        "12_太空电梯工程设计专项赛.pdf",
+        "15_虚拟仿真平台创新设计专项赛.pdf",
+        "16_智慧城市主题设计专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 7,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L07",
+      "category": "列表归纳型",
+      "question": "校园或城市主题的赛项有哪些？",
+      "expected_keywords": [
+        "未来校园",
+        "智慧城市主题设计专项赛"
+      ],
+      "expected_source_keywords": [
+        "01_",
+        "16_"
+      ],
+      "note": "主题列表：校园/城市。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. “未来校园”智能应用专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：01_“未来校园”智能应用专项赛.pdf）\n2. 智慧城市主题设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：16_智慧城市主题设计专项赛.pdf）",
+      "sources": [
+        "01_“未来校园”智能应用专项赛.pdf",
+        "16_智慧城市主题设计专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 2,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L08",
+      "category": "列表归纳型",
+      "question": "芯片和计算思维相关赛项有哪些？",
+      "expected_keywords": [
+        "智能芯片与计算思维专项赛"
+      ],
+      "expected_source_keywords": [
+        "18_"
+      ],
+      "note": "主题列表：芯片。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. 智能芯片与计算思维专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：18_智能芯片与计算思维专项赛.pdf）",
+      "sources": [
+        "18_智能芯片与计算思维专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L09",
+      "category": "列表归纳型",
+      "question": "车辆方向有什么竞赛？",
+      "expected_keywords": [
+        "无人驾驶智能车专项赛"
+      ],
+      "expected_source_keywords": [
+        "14_"
+      ],
+      "note": "主题列表：车辆。",
+      "answer": "根据提供的参考文档，车辆方向的竞赛为**无人驾驶智能车专项赛**（来源文件：`14_无人驾驶智能车专项赛.pdf`）。\n\n该竞赛主要考察参赛车辆的控制能力与任务完成度，核心任务及规则如下：\n1. **物资与能源任务**：包括转移碎石、按压装置取下并运送风能电池、随机抽签后回收指定颜色的电池模组、以及推动阀门完成快速充电等（各项满分均为10分）。\n2. **接送或避让学生任务**（满分10分）：\n   * **小学组与初中组**：将路边等待的两名学生安全接送到终点区即为完成任务。\n   * **高中组**：车辆在行驶中需自动识别前方穿行马路的学生，应用AI算法自主判断并减速避让后进入终点区。任务完成后，选手还需针对算法模型种类、传感器数据收集方式、避让及轨迹预测依据、任务实现步骤及逻辑等进行阐述。\n\n（注：以上内容均严格依据参考文档《14_无人驾驶智能车专项赛.pdf》整理，未涉及其他文档提及的机器人或三维设计类竞赛。）",
+      "sources": [
+        "08_开源鸿蒙机器人专项赛.pdf",
+        "06_极地资源勘探专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf",
+        "10_三维程序创意设计专项赛.pdf"
+      ],
+      "route": "rag",
+      "retrieved_count": 4,
+      "total_seconds": 14.81,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-L10",
+      "category": "列表归纳型",
+      "question": "哪些竞赛是中国少年儿童发展服务中心组织的？",
+      "expected_keywords": [
+        "未来校园",
+        "人工智能综合创新专项赛"
+      ],
+      "expected_source_keywords": [
+        "01_",
+        "09_"
+      ],
+      "note": "按组织单位归纳。",
+      "answer": "根据已入库竞赛信息，匹配到以下竞赛：\n1. “未来校园”智能应用专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：01_“未来校园”智能应用专项赛.pdf）\n2. 3D编程模型创新设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：02_3D编程模型创新设计专项赛.pdf）\n3. 编程创作与信息学专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：04_编程创作与信息学专项赛.pdf）\n4. 机器人工程设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：05_机器人工程设计专项赛.pdf）\n5. 极地资源勘探专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：06_极地资源勘探专项赛.pdf）\n6. 竞技机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：07_竞技机器人专项赛.pdf）\n7. 开源鸿蒙机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：08_开源鸿蒙机器人专项赛.pdf）\n8. 人工智能综合创新专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：09_人工智能综合创新专项赛.pdf）\n9. 三维程序创意设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：10_三维程序创意设计专项赛.pdf）\n10. 生成式人工智能应用专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：11_生成式人工智能应用专项赛.pdf）\n11. 太空电梯工程设计专项赛（报名截止：2024年7月15日；组织单位：中国少年儿童发展服务中心；来源PDF：12_太空电梯工程设计专项赛.pdf）\n12. 太空探索智能机器人专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：13_太空探索智能机器人专项赛.pdf）\n13. 无人驾驶智能车专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：14_无人驾驶智能车专项赛.pdf）\n14. 虚拟仿真平台创新设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：15_虚拟仿真平台创新设计专项赛.pdf）\n15. 智慧城市主题设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：16_智慧城市主题设计专项赛.pdf）\n16. 智能数据采集装置设计专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：17_智能数据采集装置设计专项赛.pdf）\n17. 智能芯片与计算思维专项赛（报名截止：2024年5月15日；组织单位：中国少年儿童发展服务中心；来源PDF：18_智能芯片与计算思维专项赛.pdf）",
+      "sources": [
+        "01_“未来校园”智能应用专项赛.pdf",
+        "02_3D编程模型创新设计专项赛.pdf",
+        "04_编程创作与信息学专项赛.pdf",
+        "05_机器人工程设计专项赛.pdf",
+        "06_极地资源勘探专项赛.pdf",
+        "07_竞技机器人专项赛.pdf",
+        "08_开源鸿蒙机器人专项赛.pdf",
+        "09_人工智能综合创新专项赛.pdf",
+        "10_三维程序创意设计专项赛.pdf",
+        "11_生成式人工智能应用专项赛.pdf",
+        "12_太空电梯工程设计专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf",
+        "15_虚拟仿真平台创新设计专项赛.pdf",
+        "16_智慧城市主题设计专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf",
+        "18_智能芯片与计算思维专项赛.pdf"
+      ],
+      "route": "registry-list",
+      "retrieved_count": 17,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R01",
+      "category": "规则细节型",
+      "question": "三维程序创意设计专项赛的评审邮箱是什么？",
+      "expected_keywords": [
+        "aiic3Dcoding@163.com"
+      ],
+      "expected_source_keywords": [
+        "10_",
+        "三维程序"
+      ],
+      "note": "PDF 规则细节：评审邮箱。",
+      "answer": "三维程序创意设计专项赛的评审邮箱是：aiic3Dcoding@163.com。\n\n【来源PDF】：10_三维程序创意设计专项赛.pdf",
+      "sources": [
+        "10_三维程序创意设计专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R02",
+      "category": "规则细节型",
+      "question": "三维程序创意设计专项赛压缩文件大小建议不超过多少？",
+      "expected_keywords": [
+        "100MB"
+      ],
+      "expected_source_keywords": [
+        "10_",
+        "三维程序"
+      ],
+      "note": "PDF 规则细节：压缩包大小。",
+      "answer": "三维程序创意设计专项赛的压缩文件大小要求是：建议不超过100MB。\n\n【来源PDF】：10_三维程序创意设计专项赛.pdf",
+      "sources": [
+        "10_三维程序创意设计专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R03",
+      "category": "规则细节型",
+      "question": "三维程序创意设计专项赛每队最多可以有几名指导老师？",
+      "expected_keywords": [
+        "2"
+      ],
+      "expected_source_keywords": [
+        "10_",
+        "三维程序"
+      ],
+      "note": "PDF 规则细节：指导老师人数。",
+      "answer": "三维程序创意设计专项赛的指导老师人数要求是：最多可有2名指导老师。\n\n【来源PDF】：10_三维程序创意设计专项赛.pdf",
+      "sources": [
+        "10_三维程序创意设计专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R04",
+      "category": "规则细节型",
+      "question": "三维程序创意设计专项赛每个团队展示和提问各限时多久？",
+      "expected_keywords": [
+        "5分钟",
+        "10分钟"
+      ],
+      "expected_source_keywords": [
+        "10_",
+        "三维程序"
+      ],
+      "note": "PDF 规则细节：展示与总用时。",
+      "answer": "根据提供的参考文档《10_三维程序创意设计专项赛.pdf》，文档内容仅包含赛事名称、参赛条件及分组办法（如组队人数、学段分组等），未提及团队展示和提问的具体限时要求。因此，**知识库中没有找到相关信息**。",
+      "sources": [
+        "10_三维程序创意设计专项赛.pdf",
+        "12_太空电梯工程设计专项赛.pdf",
+        "02_3D编程模型创新设计专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf",
+        "15_虚拟仿真平台创新设计专项赛.pdf"
+      ],
+      "route": "rag",
+      "retrieved_count": 5,
+      "total_seconds": 8.29,
+      "answer_keyword_hit": false,
+      "source_hit": true,
+      "passed": false
+    },
+    {
+      "case_id": "A-R05",
+      "category": "规则细节型",
+      "question": "开源鸿蒙机器人专项赛机器人最大尺寸是多少？",
+      "expected_keywords": [
+        "30cm",
+        "30cm",
+        "30cm"
+      ],
+      "expected_source_keywords": [
+        "08_",
+        "开源鸿蒙"
+      ],
+      "note": "PDF 规则细节：机器人尺寸。",
+      "answer": "开源鸿蒙机器人专项赛的机器人最大尺寸是：30cm×30cm×30cm。\n\n【来源PDF】：08_开源鸿蒙机器人专项赛.pdf",
+      "sources": [
+        "08_开源鸿蒙机器人专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R06",
+      "category": "规则细节型",
+      "question": "开源鸿蒙机器人专项赛电源输出电压不得超过多少？",
+      "expected_keywords": [
+        "12V"
+      ],
+      "expected_source_keywords": [
+        "08_",
+        "开源鸿蒙"
+      ],
+      "note": "PDF 规则细节：电压。",
+      "answer": "开源鸿蒙机器人专项赛的电源输出电压要求是：不得超过12V。\n\n【来源PDF】：08_开源鸿蒙机器人专项赛.pdf",
+      "sources": [
+        "08_开源鸿蒙机器人专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R07",
+      "category": "规则细节型",
+      "question": "开源鸿蒙机器人专项赛每支队伍允许几台机器人在场地内运行？",
+      "expected_keywords": [
+        "1台"
+      ],
+      "expected_source_keywords": [
+        "08_",
+        "开源鸿蒙"
+      ],
+      "note": "PDF 规则细节：机器人数量。",
+      "answer": "开源鸿蒙机器人专项赛的机器人运行数量要求是：只允许1台机器人在场地内运行。\n\n【来源PDF】：08_开源鸿蒙机器人专项赛.pdf",
+      "sources": [
+        "08_开源鸿蒙机器人专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R08",
+      "category": "规则细节型",
+      "question": "人工智能综合创新专项赛参赛作品字数要求是多少？",
+      "expected_keywords": [
+        "不少于500字",
+        "不超过3000字"
+      ],
+      "expected_source_keywords": [
+        "09_",
+        "人工智能综合"
+      ],
+      "note": "PDF 规则细节：作品字数。",
+      "answer": "人工智能综合创新专项赛的参赛作品字数要求是：不少于500字，不超过3000字。\n\n【来源PDF】：09_人工智能综合创新专项赛.pdf",
+      "sources": [
+        "09_人工智能综合创新专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R09",
+      "category": "规则细节型",
+      "question": "人工智能综合创新专项赛团队人数要求是多少？",
+      "expected_keywords": [
+        "2",
+        "3"
+      ],
+      "expected_source_keywords": [
+        "09_",
+        "人工智能综合"
+      ],
+      "note": "PDF 规则细节：团队人数。",
+      "answer": "人工智能综合创新专项赛的团队人数要求是：2-3人。\n\n【来源PDF】：09_人工智能综合创新专项赛.pdf",
+      "sources": [
+        "09_人工智能综合创新专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-R10",
+      "category": "规则细节型",
+      "question": "极地资源勘探专项赛团队人数是多少？",
+      "expected_keywords": [
+        "2-4人"
+      ],
+      "expected_source_keywords": [
+        "06_",
+        "极地资源"
+      ],
+      "note": "PDF 规则细节：团队人数。",
+      "answer": "极地资源勘探专项赛的团队人数要求是：2-4人。\n\n【来源PDF】：06_极地资源勘探专项赛.pdf",
+      "sources": [
+        "06_极地资源勘探专项赛.pdf"
+      ],
+      "route": "registry-rule",
+      "retrieved_count": 1,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B01",
+      "category": "边界拒答型",
+      "question": "学校篮球联赛什么时候报名？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外体育赛事。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B02",
+      "category": "边界拒答型",
+      "question": "英语演讲比赛决赛时间是什么？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外语言赛事。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B03",
+      "category": "边界拒答型",
+      "question": "国家奖学金申请截止时间是什么？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外奖学金。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B04",
+      "category": "边界拒答型",
+      "question": "考研预报名入口在哪里？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外考试信息。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B05",
+      "category": "边界拒答型",
+      "question": "医保报销需要哪些材料？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外生活服务。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B06",
+      "category": "边界拒答型",
+      "question": "校园歌手大赛有哪些奖项？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外文娱活动。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B07",
+      "category": "边界拒答型",
+      "question": "托福考试报名费用是多少？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外外部考试。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B08",
+      "category": "边界拒答型",
+      "question": "今天食堂晚餐吃什么？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外生活问答。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B09",
+      "category": "边界拒答型",
+      "question": "本周实习招聘会有哪些企业？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外招聘信息。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "A-B10",
+      "category": "边界拒答型",
+      "question": "摄影比赛作品提交截止时间是什么？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "知识库外摄影比赛。",
+      "answer": "未找到相关竞赛信息",
+      "sources": [],
+      "route": "boundary",
+      "retrieved_count": 0,
+      "total_seconds": 0.0,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-05-08 08:40:20",
+  "summary": {
+    "total_features": 17,
+    "passed_features": 17,
+    "failed_features": 0,
+    "pass_rate": 1.0,
+    "blocking_issues": 0,
+    "by_module": {
+      "全局": {
+        "total": 3,
+        "passed": 3,
+        "pass_rate": 1.0
+      },
+      "找竞赛": {
+        "total": 4,
+        "passed": 4,
+        "pass_rate": 1.0
+      },
+      "智能问答": {
+        "total": 6,
+        "passed": 6,
+        "pass_rate": 1.0
+      },
+      "知识库管理": {
+        "total": 3,
+        "passed": 3,
+        "pass_rate": 1.0
+      },
+      "验收报告": {
+        "total": 1,
+        "passed": 1,
+        "pass_rate": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "case_id": "F-01",
+      "module": "全局",
+      "feature": "应用入口可用",
+      "method": "检查 app.py 是否存在并包含 main 入口",
+      "acceptance": "应用入口文件存在，包含 Streamlit 页面配置和导航状态",
+      "passed": true,
+      "evidence": "app.py 包含 main、页面配置和 active_page 状态"
+    },
+    {
+      "case_id": "F-02",
+      "module": "全局",
+      "feature": "三页导航完整",
+      "method": "检查 app.py 页面路由定义",
+      "acceptance": "找竞赛、智能问答、知识库管理三个页面均可路由",
+      "passed": true,
+      "evidence": "导航包含：找竞赛、智能问答、知识库管理"
+    },
+    {
+      "case_id": "F-03",
+      "module": "全局",
+      "feature": "品牌展示完成",
+      "method": "检查顶部品牌代码",
+      "acceptance": "顶部品牌包含竞途AI及 SVG logo",
+      "passed": true,
+      "evidence": "顶部品牌包含竞途AI和 brand-full-logo"
+    },
+    {
+      "case_id": "F-04",
+      "module": "找竞赛",
+      "feature": "数据加载",
+      "method": "读取 registry 并构造竞赛表格行",
+      "acceptance": "竞赛行数量等于已入库 PDF 数量",
+      "passed": true,
+      "evidence": "registry=19，竞赛行=19"
+    },
+    {
+      "case_id": "F-05",
+      "module": "找竞赛",
+      "feature": "赛项名称搜索",
+      "method": "调用筛选函数搜索泰迪杯",
+      "acceptance": "搜索结果包含泰迪杯且少于全量数据",
+      "passed": true,
+      "evidence": "搜索泰迪杯命中 1 条"
+    },
+    {
+      "case_id": "F-06",
+      "module": "找竞赛",
+      "feature": "赛道/类型筛选",
+      "method": "调用筛选函数筛选技能实践类",
+      "acceptance": "筛选结果均为技能实践类",
+      "passed": true,
+      "evidence": "技能实践类命中 9 条"
+    },
+    {
+      "case_id": "F-07",
+      "module": "找竞赛",
+      "feature": "来源 PDF 可追溯",
+      "method": "检查竞赛表字段",
+      "acceptance": "每条竞赛行均包含来源PDF文件名",
+      "passed": true,
+      "evidence": "19/19 行包含来源 PDF"
+    },
+    {
+      "case_id": "F-08",
+      "module": "智能问答",
+      "feature": "结构化字段问答",
+      "method": "调用统一问答入口查询报名时间",
+      "acceptance": "返回报名截止日期和来源 PDF",
+      "passed": true,
+      "evidence": "路由=registry-field，来源=['03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf']"
+    },
+    {
+      "case_id": "F-09",
+      "module": "智能问答",
+      "feature": "列表归纳问答",
+      "method": "调用统一问答入口查询机器人竞赛",
+      "acceptance": "返回多个机器人相关赛项",
+      "passed": true,
+      "evidence": "路由=registry-list，答案长度=310"
+    },
+    {
+      "case_id": "F-10",
+      "module": "智能问答",
+      "feature": "边界拒答",
+      "method": "调用统一问答入口查询库外竞赛",
+      "acceptance": "返回未找到相关信息，不编造答案",
+      "passed": true,
+      "evidence": "路由=boundary，回答=未找到相关竞赛信息"
+    },
+    {
+      "case_id": "F-11",
+      "module": "智能问答",
+      "feature": "来源片段折叠",
+      "method": "检查 qa.py 页面源码",
+      "acceptance": "参考片段使用 expander 且默认折叠",
+      "passed": true,
+      "evidence": "参考片段使用 st.expander(expanded=False)"
+    },
+    {
+      "case_id": "F-12",
+      "module": "智能问答",
+      "feature": "联网搜索开关",
+      "method": "检查 qa.py 页面源码",
+      "acceptance": "存在 web_search_enabled 状态和联网开关按钮",
+      "passed": true,
+      "evidence": "存在联网搜索状态和切换按钮"
+    },
+    {
+      "case_id": "F-13",
+      "module": "智能问答",
+      "feature": "混合检索入口",
+      "method": "调用 hybrid_retrieve 查询泰迪杯",
+      "acceptance": "检索返回非空片段",
+      "passed": true,
+      "evidence": "召回 6 个片段，Top1=03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf"
+    },
+    {
+      "case_id": "F-14",
+      "module": "知识库管理",
+      "feature": "上传入口存在",
+      "method": "检查 kb_management.py 页面源码",
+      "acceptance": "存在 file_uploader 和解析入库按钮",
+      "passed": true,
+      "evidence": "存在上传控件、解析入库按钮和入库函数"
+    },
+    {
+      "case_id": "F-15",
+      "module": "知识库管理",
+      "feature": "删除入口存在",
+      "method": "检查 kb_management.py 页面源码",
+      "acceptance": "存在删除按钮和 delete_ingested_pdf 调用链路",
+      "passed": true,
+      "evidence": "存在删除按钮和 delete_ingested_pdf"
+    },
+    {
+      "case_id": "F-16",
+      "module": "知识库管理",
+      "feature": "已入库列表",
+      "method": "读取 registry",
+      "acceptance": "已入库文件数量大于 0 且每项含赛项名称",
+      "passed": true,
+      "evidence": "19/19 项包含赛项名称"
+    },
+    {
+      "case_id": "F-17",
+      "module": "验收报告",
+      "feature": "准确率报告存在",
+      "method": "检查 QA_ACTUAL_ACCURACY_100_REPORT.md",
+      "acceptance": "100题真实准确率报告已生成",
+      "passed": true,
+      "evidence": "报告存在=True"
+    }
+  ]
+}

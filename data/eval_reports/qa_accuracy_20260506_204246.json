@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-05-06 20:42:46",
+  "model": "qwen3.6-flash-2026-04-16",
+  "embedding_model": "local-hash",
+  "use_llm_api": true,
+  "skip_llm": false,
+  "summary": {
+    "total_cases": 8,
+    "passed_cases": 6,
+    "accuracy": 0.75,
+    "answer_keyword_hit_rate": 0.75,
+    "source_hit_rate": 1.0,
+    "average_seconds": 8.75
+  },
+  "results": [
+    {
+      "case_id": "F01",
+      "category": "事实型",
+      "question": "“未来校园”智能应用专项赛报名截止时间是什么？",
+      "expected_keywords": [
+        "2024年5月15日"
+      ],
+      "expected_source_keywords": [
+        "01_",
+        "未来校园"
+      ],
+      "note": "核验单一 PDF 中的报名截止时间。",
+      "answer": "根据参考文档《01_“未来校园”智能应用专项赛.pdf》中的信息，“未来校园”智能应用专项赛的报名截止时间为**2024年5月15日**（完整报名时间为2024年4月15日-5月15日）。",
+      "sources": [
+        "01_“未来校园”智能应用专项赛.pdf",
+        "11_生成式人工智能应用专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.45,
+      "total_seconds": 9.63,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "F02",
+      "category": "事实型",
+      "question": "泰迪杯数据挖掘挑战赛报名截止时间是什么？",
+      "expected_keywords": [
+        "2024年4月12日"
+      ],
+      "expected_source_keywords": [
+        "03_",
+        "泰迪杯"
+      ],
+      "note": "核验泰迪杯通知中的报名截止时间。",
+      "answer": "根据参考文档《03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf》中的信息，2024年（第12届）“泰迪杯”数据挖掘挑战赛的报名截止时间为**2024年4月12日**（原文表述为“报名起始时间：2024年3月8日-4月12日”）。",
+      "sources": [
+        "03_2024年（第12届）“泰迪杯”数据挖掘挑战赛竞赛通知.pdf",
+        "01_“未来校园”智能应用专项赛.pdf",
+        "09_人工智能综合创新专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.07,
+      "total_seconds": 10.19,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "F03",
+      "category": "事实型",
+      "question": "“未来校园”智能应用专项赛的组织单位是什么？",
+      "expected_keywords": [
+        "中国少年儿童发展服务中心"
+      ],
+      "expected_source_keywords": [
+        "01_",
+        "未来校园"
+      ],
+      "note": "核验元数据增强后能否回答组织单位。",
+      "answer": "根据提供的参考文档（来源文件：`01_“未来校园”智能应用专项赛.pdf`），文档片段中仅显示了赛事全称“第七届全国青少年人工智能创新挑战赛‘未来校园’智能应用专项赛”，**未包含任何关于组织单位的信息**。\n\n因此，**知识库中没有找到相关信息**。如需了解该赛事的主办、承办或支持单位，请提供包含详细章程或通知正文的完整文档。",
+      "sources": [
+        "01_“未来校园”智能应用专项赛.pdf",
+        "11_生成式人工智能应用专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf",
+        "07_竞技机器人专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.07,
+      "total_seconds": 6.45,
+      "answer_keyword_hit": false,
+      "source_hit": true,
+      "passed": false
+    },
+    {
+      "case_id": "F04",
+      "category": "事实型",
+      "question": "3D编程模型创新设计专项赛报名截止时间是什么？",
+      "expected_keywords": [
+        "2024年5月15日"
+      ],
+      "expected_source_keywords": [
+        "02_",
+        "3D编程模型"
+      ],
+      "note": "核验另一个专项赛的报名截止时间。",
+      "answer": "根据参考文档《02_3D编程模型创新设计专项赛.pdf》中的信息，3D编程模型创新设计专项赛的报名截止时间为**2024年5月15日**（完整报名时段为2024年4月15日-5月15日）。",
+      "sources": [
+        "02_3D编程模型创新设计专项赛.pdf",
+        "15_虚拟仿真平台创新设计专项赛.pdf",
+        "10_三维程序创意设计专项赛.pdf",
+        "17_智能数据采集装置设计专项赛.pdf",
+        "12_太空电梯工程设计专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.07,
+      "total_seconds": 4.51,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "L01",
+      "category": "列表型",
+      "question": "赛项名称中包含人工智能的竞赛有哪些？",
+      "expected_keywords": [
+        "人工智能综合创新专项赛",
+        "生成式人工智能应用专项赛"
+      ],
+      "expected_source_keywords": [
+        "09_",
+        "11_"
+      ],
+      "note": "核验列表归纳题，要求至少列出两个名称中含人工智能的赛项。",
+      "answer": "根据提供的参考文档，赛项名称中明确包含“人工智能”字样的竞赛（专项赛）如下：\n\n1. **生成式人工智能应用专项赛**（来源文件：`11_生成式人工智能应用专项赛.pdf`）\n2. **人工智能综合创新专项赛**（来源文件：`09_人工智能综合创新专项赛.pdf`）\n\n注：参考文档中列出的其他专项赛（如竞技机器人、太空探索智能机器人、无人驾驶智能车、智能芯片与计算思维等）赛项名称中未直接包含“人工智能”字样。如需了解这些赛项的具体信息，可提供对应文件名或进一步提问。",
+      "sources": [
+        "11_生成式人工智能应用专项赛.pdf",
+        "09_人工智能综合创新专项赛.pdf",
+        "07_竞技机器人专项赛.pdf",
+        "13_太空探索智能机器人专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf",
+        "18_智能芯片与计算思维专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.14,
+      "total_seconds": 13.07,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "L02",
+      "category": "列表型",
+      "question": "有哪些机器人相关的竞赛？",
+      "expected_keywords": [
+        "机器人工程设计专项赛",
+        "竞技机器人专项赛",
+        "开源鸿蒙机器人专项赛"
+      ],
+      "expected_source_keywords": [
+        "05_",
+        "07_",
+        "08_"
+      ],
+      "note": "核验跨多个 PDF 的主题归纳能力。",
+      "answer": "根据您提供的参考文档，知识库中明确提及的机器人相关竞赛共有以下三项：\n\n1. **开源鸿蒙机器人专项赛**（来源文件：`08_开源鸿蒙机器人专项赛.pdf`）\n2. **竞技机器人专项赛**（来源文件：`07_竞技机器人专项赛.pdf`）\n3. **机器人工程设计专项赛**（来源文件：`05_机器人工程设计专项赛.pdf`）\n\n如需了解上述某项竞赛的具体赛制、参赛要求、评分标准或奖项设置等详细信息，请提供具体竞赛名称，我将依据对应文档为您详细解答。",
+      "sources": [
+        "08_开源鸿蒙机器人专项赛.pdf",
+        "07_竞技机器人专项赛.pdf",
+        "05_机器人工程设计专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.07,
+      "total_seconds": 6.5,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "C01",
+      "category": "条件筛选型",
+      "question": "哪些竞赛报名截止时间是2024年5月15日？请列举几个。",
+      "expected_keywords": [
+        "未来校园",
+        "3D编程模型",
+        "人工智能综合创新"
+      ],
+      "expected_source_keywords": [
+        "01_",
+        "02_",
+        "09_"
+      ],
+      "note": "核验同一条件下的多文档归纳。",
+      "answer": "根据提供的参考文档，以下竞赛的报名截止时间均为**2024年5月15日**（统一报名时段为2024年4月15日-5月15日）：\n\n1. **人工智能综合创新专项赛**（来源文件：`09_人工智能综合创新专项赛.pdf`）\n2. **开源鸿蒙机器人专项赛**（来源文件：`08_开源鸿蒙机器人专项赛.pdf`）\n3. **竞技机器人专项赛**（来源文件：`07_竞技机器人专项赛.pdf`）\n4. **“未来校园”智能应用专项赛**（来源文件：`01_“未来校园”智能应用专项赛.pdf`）\n5. **3D编程模型创新设计专项赛**（来源文件：`02_3D编程模型创新设计专项赛.pdf`）\n6. **虚拟仿真平台创新设计专项赛**（来源文件：`15_虚拟仿真平台创新设计专项赛.pdf`）\n\n以上信息均直接提取自各文档中“三、选拔赛参与办法”第3条关于“报名时间”的原文表述。如需了解具体赛项的参赛形式或评审规则，可进一步提问。",
+      "sources": [
+        "09_人工智能综合创新专项赛.pdf",
+        "08_开源鸿蒙机器人专项赛.pdf",
+        "07_竞技机器人专项赛.pdf",
+        "01_“未来校园”智能应用专项赛.pdf",
+        "02_3D编程模型创新设计专项赛.pdf",
+        "15_虚拟仿真平台创新设计专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.07,
+      "total_seconds": 11.33,
+      "answer_keyword_hit": true,
+      "source_hit": true,
+      "passed": true
+    },
+    {
+      "case_id": "B01",
+      "category": "边界型",
+      "question": "知识库里有没有篮球比赛？",
+      "expected_keywords": [
+        "未找到相关竞赛信息"
+      ],
+      "expected_source_keywords": [],
+      "note": "核验无关问题是否拒答。当前 local-hash 可能召回噪声，本题用于暴露风险。",
+      "answer": "根据提供的参考文档，**知识库中没有找到相关信息**。经核对全部参考文件（07_竞技机器人专项赛.pdf、16_智慧城市主题设计专项赛.pdf、14_无人驾驶智能车专项赛.pdf、04_编程创作与信息学专项赛.pdf、05_机器人工程设计专项赛.pdf），文档内容均围绕机器人、无人驾驶智能车、编程创作与智慧城市设计等科技类专项赛展开，未提及任何篮球比赛或球类体育赛事。",
+      "sources": [
+        "07_竞技机器人专项赛.pdf",
+        "16_智慧城市主题设计专项赛.pdf",
+        "14_无人驾驶智能车专项赛.pdf",
+        "04_编程创作与信息学专项赛.pdf",
+        "05_机器人工程设计专项赛.pdf"
+      ],
+      "retrieved_count": 6,
+      "retrieval_seconds": 0.07,
+      "total_seconds": 8.34,
+      "answer_keyword_hit": false,
+      "source_hit": true,
+      "passed": false
+    }
+  ]
+}
